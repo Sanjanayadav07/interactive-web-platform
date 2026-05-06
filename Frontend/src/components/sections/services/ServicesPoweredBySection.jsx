@@ -105,9 +105,8 @@ function ProductCard({ product, className = "" }) {
         <div className="flex items-center gap-2 mb-1">
           <span className="text-base leading-none">{product.emoji}</span>
           <h3
-            className={`font-bold text-base leading-tight ${
-              product.highlight ? "text-blue" : "text-white"
-            }`}
+            className={`font-bold text-base leading-tight ${product.highlight ? "text-blue" : "text-white"
+              }`}
             style={product.highlight ? { textShadow: "0 0 12px rgba(0,188,212,0.6)" } : {}}
           >
             {product.title}
@@ -131,47 +130,55 @@ export default function ServicesPoweredBySection() {
   return (
     <section className="bg-dark-primary py-24 px-8">
       <div className="max-w-7xl mx-auto">
+
         {/* Heading */}
         <div className="text-center mb-14">
           <h2 className="heading-hero font-black text-4xl md:text-5xl text-white">
             Powered By Our{" "}
-            <span className="text-blue" style={{ textShadow: "0 0 30px rgba(0,188,212,0.4)" }}>
+            <span
+              className="text-blue"
+              style={{ textShadow: "0 0 20px rgba(0,188,212,0.25)" }}
+            >
               Products
             </span>
           </h2>
-          <p className="text-slate-text mt-4 text-lg">Every service is backed by our cutting-edge technology stack.</p>
+
+          <p className="text-slate-text mt-4 text-lg">
+            Every service is backed by our cutting-edge technology stack.
+          </p>
         </div>
 
-        {/* Row 1 — 3 cards */}
+        {/* Row 1 */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
           {products.slice(0, 3).map((p, i) => (
             <ProductCard key={i} product={p} className="h-72" />
           ))}
         </div>
 
-        {/* Row 2 — 3 cards */}
+        {/* Row 2 */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
           {products.slice(3, 6).map((p, i) => (
             <ProductCard key={i} product={p} className="h-64" />
           ))}
         </div>
 
-        {/* Row 3 — 4 cards */}
+        {/* Row 3 */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
           {products.slice(6, 10).map((p, i) => (
             <ProductCard key={i} product={p} className="h-56" />
           ))}
         </div>
 
-        {/* CTA button */}
+        {/* CTA */}
         <div className="flex justify-center">
           <Link
             to="/products"
-            className="inline-flex items-center gap-2 px-8 py-4 bg-blue hover:bg-blue-light text-dark-primary font-bold rounded-full transition-all duration-300 hover:shadow-[0_0_25px_rgba(0,188,212,0.5)] no-underline text-base"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-white text-black font-medium rounded-md no-underline"
           >
             Explore all Products <ArrowRight size={18} />
           </Link>
         </div>
+
       </div>
     </section>
   );
