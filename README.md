@@ -2,22 +2,15 @@
 
 A modern, responsive marketing website for **Crossworks**, a company specializing in immersive technology experiences — including interactive museums, brand activations, experiential marketing, and innovation centers.
 
-Built with **React 18**, **Vite**, **Tailwind CSS v4**, and **React Router v7**.
-
 ---
 
 ## 🚀 Getting Started
-
-### Prerequisites
-
-- [Node.js](https://nodejs.org/) v18 or higher
-- npm v9 or higher
 
 ### Installation
 
 ```bash
 # Clone the repository
-git clone https://github.com/MysticBaghel/Crossworks.git
+git clone https://github.com/<your repo>
 cd Crossworks/Frontend
 
 # Install dependencies
@@ -42,7 +35,7 @@ The app will be running at `http://localhost:5173`
 ## 📁 Project Structure
 
 ```
-Crossworks/
+assgn/
 ├── .gitignore
 ├── README.md
 │
@@ -92,17 +85,12 @@ Crossworks/
                 │   ├── HeroSection.jsx
                 │   ├── ProductsSection.jsx
                 │   ├── ExpertiseSection.jsx
-                │   ├── PresentationSection.jsx
-                │   ├── PortfolioSection.jsx
-                │   ├── GlobalPresenceSection.jsx
-                │   └── TrustedPartnersSection.jsx
+                │ 
                 ├── about/
                 │   ├── AboutHeroSection.jsx
                 │   ├── AboutMissionSection.jsx
                 │   ├── AboutJourneySection.jsx
-                │   ├── AboutLifeSection.jsx
-                │   ├── AboutPartnersSection.jsx
-                │   └── AboutCTASection.jsx
+                │ 
                 ├── contact/
                 │   ├── ContactHeroSection.jsx
                 │   └── ContactFormSection.jsx
@@ -116,80 +104,19 @@ Crossworks/
                 └── services/
                     ├── ServicesHeroSection.jsx
                     ├── ServicesExpertiseSection.jsx
-                    ├── ServicesPoweredBySection.jsx
-                    ├── ServicesProcessSection.jsx
-                    └── ServicesCTASection.jsx
 ```
 
 ---
-
-## 🛣️ Routes
-
-| Path | Page |
-|---|---|
-| `/` | Home |
-| `/products` | Products |
-| `/rentals` | Rentals |
-| `/services` | Services |
-| `/about` | About Us |
-| `/contacts` | Contact |
-| `/expertise/:slug` | Dynamic Expertise page |
-| `/portfolio` | Portfolio |
-| `/blog` | Blog |
-| `/careers` | Careers |
-| `/exhibition-calendar` | Exhibition Calendar |
-
-### Expertise Slugs
-
-The `/expertise/:slug` route is driven by `src/data/expertiseData.js`. Valid slugs are:
-
-- `experiential-marketing`
-- `interactive-museums`
-- `event-conferences`
-- `brand-activations`
-- `immersive-exhibitions`
-- `innovation-center`
-
+## ⚙️ Tech Stack
+ - React
+ - Vite
+ - Tailwind CSS
+ - React Router
+ - Lucide Icons
 ---
-
 ## 🎨 Design System
 
 Custom Tailwind tokens defined in `tailwind.config.js`:
-
-### Colors
-
-| Token | Value | Usage |
-|---|---|---|
-| `blue` | `#00bcd4` | Primary accent, CTAs, headings |
-| `blue-light` | `#26d9ef` | Hover states |
-| `dark-primary` | `#040d18` | Page background |
-| `dark-secondary` | `#071220` | Section backgrounds, navbar |
-| `dark-card` | `#0a1929` | Card backgrounds |
-| `dark-hover` | `#0d2137` | Hover backgrounds |
-| `slate-text` | `#8ca0b8` | Body text, descriptions |
-| `slate-muted` | `#4a6580` | Muted/secondary text |
-
-### Border Tokens
-
-| Token | Value |
-|---|---|
-| `border-subtle` | `rgba(0,188,212,0.18)` |
-| `border-card` | `rgba(255,255,255,0.06)` |
-
-### Typography
-
-- **Font**: [Montserrat](https://fonts.google.com/specimen/Montserrat) (imported via Google Fonts in `globals.css`)
-
-### Animations
-
-| Class | Effect |
-|---|---|
-| `animate-fade-up` | Fade in + slide up on load |
-| `animate-fade-in` | Fade in on load |
-| `animate-marquee` | Infinite horizontal scroll (partner logos) |
-| `animate-scroll-bounce` | Bouncing scroll indicator |
-| `animate-pulse-glow` | Pulsing cyan glow on elements |
-
 ---
 
 ## 🧩 Key Components
@@ -205,24 +132,6 @@ Custom Tailwind tokens defined in `tailwind.config.js`:
 - Fixed secondary subnav bar for switching between expertise areas
 - Full-screen hero with background image per expertise
 - Content cards grid pulled from `expertiseData.js`
-
-### `expertiseData.js`
-Central data file for all expertise pages. Each entry contains:
-```js
-{
-  slug: "immersive-exhibitions",
-  label: "Immersive Exhibitions",
-  tagline: "Full-Sensory Experiences",
-  heading: "Design Exhibition Spaces That Captivate Every Sense",
-  description: "...",
-  bg: "/src/public/bg02.png",
-  deliverTitle: "What We Deliver",
-  deliverSubtitle: "...",
-  cards: [
-    { title: "...", desc: "..." },
-  ]
-}
-```
 
 ---
 
@@ -248,8 +157,10 @@ Central data file for all expertise pages. Each entry contains:
 
 ---
 
-## 📝 Notes
-
-- Images are stored in `src/public/` and referenced via relative import paths or direct strings in data files.
-- The project uses **Tailwind CSS v4** which has a different config approach from v3 — the `@tailwindcss/vite` plugin replaces PostCSS setup.
-- All pages follow a consistent section-based composition pattern — pages import and compose section components rather than containing inline JSX.
+## ✨ Features
+- Responsive UI
+- Portfolio & Blog pages
+- Search & filter (Rentals, Blog)
+- Careers & Events pages
+- Reusable components
+----
